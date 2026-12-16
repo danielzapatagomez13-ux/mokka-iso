@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e
+systemctl enable tuned tuned-ppd sddm
+systemctl enable nohang-desktop || systemctl enable nohang
+systemctl mask NetworkManager-wait-online.service
+sed -i 's/^GRUB_TIMEOUT=.*/GRUB_TIMEOUT=1/' /etc/default/grub || true
