@@ -33,7 +33,7 @@ jobs:
               --debian-installer none \
               --zsync false \
               --apt-recommends true \
-              --compression zstd \
+              --compression xz \
               --iso-application "MokkaOS" \
               --iso-volume "MOKKA_LIVE"
             lb build
