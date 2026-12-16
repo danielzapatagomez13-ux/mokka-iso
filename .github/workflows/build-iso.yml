@@ -33,9 +33,9 @@ jobs:
               --debian-installer none \
               --zsync false \
               --apt-recommends true \
+              --compression zstd \
               --iso-application "MokkaOS" \
               --iso-volume "MOKKA_LIVE"
-            export MKSQUASHFS_OPTIONS="-comp zstd -Xcompression-level 15"
             lb build
             ls -lh *.iso
           '
